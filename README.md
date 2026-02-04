@@ -62,4 +62,4 @@ Gera relatórios analíticos baseados em filtros temporais e de cliente.
 * **Mocking**: Abstração de dependências externas para garantir que o ambiente de desenvolvimento seja independente de serviços proprietários.
 
 ---
-Desenvolvido por [Seu Nome] - Focado em soluções escaláveis de Engenharia de Dados.
+Desenvolvido por Jayson Carvalho - Focado em soluções escaláveis de Engenharia de Dados.
