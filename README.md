@@ -29,8 +29,8 @@ O projeto utiliza uma estrutura desacoplada para garantir a manutenibilidade:
 ### Passo a Passo
 1.  **Clone o repositório**:
     ```bash
-    git clone [https://github.com/seu-usuario/nome-do-repo.git](https://github.com/seu-usuario/nome-do-repo.git)
-    cd nome-do-repo
+    git clone https://github.com/jaysonsilva/maintenance-api.git
+    cd maintenance-api
     ```
 
 2.  **Configure as variáveis de ambiente**:
