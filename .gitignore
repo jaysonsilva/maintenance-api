@@ -1,0 +1,24 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+venv/
+env/
+.venv/
+
+# --- Configurações e Segredos ---
+.env
+
+# --- Docker ---
+.dockerignore
+
+# --- Dados e Outputs ---
+data/outputs/*
+# Garante que a pasta exista no Git, mas vazia (exceto pelo arquivo .gitkeep se você criar um)
+!data/outputs/.gitkeep
+
+# --- IDEs ---
+.vscode/
+.idea/
+*.swp
